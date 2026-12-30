@@ -1,6 +1,6 @@
 # Boomcube
 
-A small 2D shooter made in Godot 4.7. You are a cube with a shotgun and no legs: recoil is the only way to move.
+A small 2D shooter made in Godot 4.7.
 
 ## Run
 
