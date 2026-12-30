@@ -1,6 +1,6 @@
 # Boomcube
 
-A small 2D shooter made in Godot 4.7.
+A small 2D shooter made in Godot 4.7. [Gameplay preview](https://youtu.be/6utzkF1tcw0)
 
 ## Run
 
